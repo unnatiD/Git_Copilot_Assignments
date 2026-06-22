@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price
+P001,Laptop,Electronics,800
+P002,Phone,Electronics,500
+P003,Headphones,Electronics,150
+P004,Shirt,Fashion,30
+P005,Shoes,Fashion,60
+P006,Watch,Accessories,120
+P007,Bag,Accessories,80
+P008,Tablet,Electronics,400
+P009,Jeans,Fashion,45
+P010,Camera,Electronics,900
